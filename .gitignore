@@ -3,5 +3,6 @@ backend/node_modules/
 frontend/node_modules/
 backend/dist/
 backend/logs/
+backend/prisma/dev.db
 
 *.log
